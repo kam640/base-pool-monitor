@@ -91,10 +91,9 @@ Expected output: `Telegram test: SENT`, and the message appears in your channel.
 py alert_bot.py
 ```
 
-**7. Open the dashboard** (in a second Command Prompt window):
+**7. Open the dashboard** (in a second Command Prompt window, in the same folder):
 
 ```
-cd C:\FlashLoanBot\alert_bot
 py -m streamlit run dashboard.py
 ```
 
