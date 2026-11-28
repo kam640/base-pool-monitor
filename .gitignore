@@ -1,0 +1,5 @@
+.env
+*.csv
+pools.json
+pools.backup.json
+__pycache__/

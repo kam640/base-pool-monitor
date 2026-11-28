@@ -1,0 +1,13 @@
+{
+  "_instructions": "Copy this file to pools.json. Replace each address with a VERIFIED Base mainnet pool address (from your quote_engine.py / advanced_engine.py config, or the pool page on basescan.org). The bot checks every address on-chain at startup and refuses to run if a pool holds the wrong tokens. Only V3-style pools work: Uniswap V3, Aerodrome Slipstream, PancakeSwap V3.",
+  "pairs": {
+    "WETH/USDC": [
+      { "name": "Uniswap V3 0.05%",       "address": "0xPASTE_VERIFIED_POOL_ADDRESS" },
+      { "name": "Aerodrome Slipstream",   "address": "0xPASTE_VERIFIED_POOL_ADDRESS" }
+    ],
+    "cbBTC/USDC": [
+      { "name": "Uniswap V3 0.05%",       "address": "0xPASTE_VERIFIED_POOL_ADDRESS" },
+      { "name": "Aerodrome Slipstream",   "address": "0xPASTE_VERIFIED_POOL_ADDRESS" }
+    ]
+  }
+}
