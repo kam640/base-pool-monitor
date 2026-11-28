@@ -33,6 +33,7 @@ The bot ran from 01:26 to 11:35 IST (about 10 hours) across 7 pools: Uniswap V3 
 | `alert_bot.py` | The monitor and Telegram alerts |
 | `dashboard.py` | Streamlit dashboard reading the CSV history |
 | `find_pools.py` | Finds real pool addresses on-chain and writes `pools.json` |
+| `digest.py` | Daily plain-English digest of the data, posted to Telegram (free template, or AI-written with an API key) |
 | `pools.example.json` | Template list of pools (if you'd rather fill it in by hand) |
 | `env.example.txt` | Template settings file |
 
@@ -100,6 +101,26 @@ py -m streamlit run dashboard.py
 ```
 
 Your browser opens at http://localhost:8501.
+
+## Daily digest (AI optional)
+
+`digest.py` reads the last 24 hours of data and posts a short plain-English summary to your Telegram channel: price moves, how often pools were mispriced after fees, the best gap, alerts sent, and whether the monitor was stopped for part of the day.
+
+```
+py digest.py --dry-run
+py digest.py
+```
+
+The first command only prints the digest. The second posts it.
+
+- **Free mode (default):** a built-in template.
+- **AI mode:** add `ANTHROPIC_API_KEY=` to `.env` and Claude writes the digest from the same numbers. It is told to use only the measured figures.
+
+To post it every morning at 9:00 on Windows:
+
+```
+schtasks /create /tn "BaseWatchDigest" /tr "py C:\path\to\digest.py" /sc daily /st 09:00
+```
 
 ## Settings (`.env`)
 
