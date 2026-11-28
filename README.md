@@ -1,5 +1,7 @@
 # Base Pool Price Monitor
 
+Built by **Base Watch Labs** · [@BaseWatchLabs](https://x.com/BaseWatchLabs) · Live alerts: [t.me/base_pool_alerts_kamil](https://t.me/base_pool_alerts_kamil)
+
 A read-only bot that watches liquidity pools on **Base mainnet** (Uniswap V3, Aerodrome Slipstream, PancakeSwap V3). It reads every pool at the **same block** and posts a **Telegram alert** when the price gap between pools, after swap fees, crosses a threshold. A **live dashboard** shows prices, spreads and alert history.
 
 - Never signs transactions and never needs a private key
